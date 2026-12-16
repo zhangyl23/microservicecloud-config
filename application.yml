@@ -1,0 +1,16 @@
+spring:
+  profiles:
+    active:
+      -dev
+---
+spring:
+  profiles: dev
+  application:
+    name: microservicecloud-config-springcloud-dev
+---
+spring:
+  profiles: test
+  application:
+    name: microservicecloud-config-springcloud-test
+
+# 请保存为 UTF-8 格式
