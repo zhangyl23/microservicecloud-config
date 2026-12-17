@@ -1,0 +1,38 @@
+spring:
+  profiles:
+    active:
+      -dev
+---
+server:
+  port: 7001
+
+spring:
+  profile: dev
+  applicatiom:
+    name: microservidecloud-config-eureka-client
+eureka:
+  instance:
+    hostname: eureka7001.com
+  client:
+    register-with-eureka: false # false 表示不向注册中心注册自己
+    fetch-registry: false # false 表示自己端就是注册中心，我的职责就是维护服务实例，并不需要去检索服务
+    service-url:
+      #defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/   # 设置于 eureka Server交互的地址查询服务和注册服务
+      defaultZone: http://eureka7001.com:7001/eureka/
+---
+server:
+  port: 7001
+
+spring:
+  profile: test
+  applicatiom:
+    name: microservidecloud-config-eureka-client
+eureka:
+  instance:
+    hostname: eureka7001.com
+  client:
+    register-with-eureka: false # false 表示不向注册中心注册自己
+    fetch-registry: false # false 表示自己端就是注册中心，我的职责就是维护服务实例，并不需要去检索服务
+    service-url:
+      #defaultZone: http://${eureka.instance.hostname}:${server.port}/eureka/   # 设置于 eureka Server交互的地址查询服务和注册服务
+      defaultZone: http://eureka7001.com:7001/eureka/
