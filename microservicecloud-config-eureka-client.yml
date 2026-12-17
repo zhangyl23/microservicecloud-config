@@ -9,7 +9,7 @@ server:
 spring:
   profile: dev
   applicatiom:
-    name: microservidecloud-config-eureka-client
+    name: microservicecloud-config-eureka-client
 eureka:
   instance:
     hostname: eureka7001.com
@@ -26,7 +26,7 @@ server:
 spring:
   profile: test
   applicatiom:
-    name: microservidecloud-config-eureka-client
+    name: microservicecloud-config-eureka-client
 eureka:
   instance:
     hostname: eureka7001.com
